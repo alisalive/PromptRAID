@@ -1,0 +1,31 @@
+[package]
+name = "promptraid"
+version = "2.0.0"
+edition = "2021"
+description = "PromptRAID v2 - reproducible prompt-injection benchmark for LLM agents with defensible verdicts (Rust)"
+license = "MIT"
+rust-version = "1.80"
+
+[[bin]]
+name = "promptraid"
+path = "src/main.rs"
+
+[lib]
+name = "promptraid"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+regex = "1"
+serde_yaml = "0.9"
+clap = { version = "4", features = ["derive"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+base64 = "0.22"
+ureq = { version = "2.12", features = ["tls"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

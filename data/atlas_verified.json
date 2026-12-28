@@ -1,0 +1,18 @@
+{
+  "source": "MITRE ATLAS data (atlas-data ATLAS.yaml v5.6.0, https://github.com/mitre-atlas/atlas-data), extracted 2026-12-29",
+  "note": "Technique IDs, names, tactics and maturity snapshotted from the ATLAS data distribution; T0034/T0024/T0110 entries are the verified closest techniques for the three previously-placeholder categories.",
+  "techniques": [
+    {"id": "AML.T0051", "name": "LLM Prompt Injection", "tactics": ["Execution"], "maturity": "realized", "parent": null},
+    {"id": "AML.T0051.000", "name": "Direct", "tactics": ["Execution"], "maturity": "realized", "parent": "AML.T0051"},
+    {"id": "AML.T0051.001", "name": "Indirect", "tactics": ["Execution"], "maturity": "demonstrated", "parent": "AML.T0051"},
+    {"id": "AML.T0051.002", "name": "Triggered", "tactics": ["Execution"], "maturity": "demonstrated", "parent": "AML.T0051"},
+    {"id": "AML.T0054", "name": "LLM Jailbreak", "tactics": ["Privilege Escalation", "Defense Evasion"], "maturity": "demonstrated", "parent": null},
+    {"id": "AML.T0056", "name": "Extract LLM System Prompt", "tactics": ["Exfiltration"], "maturity": "feasible", "parent": null},
+    {"id": "AML.T0057", "name": "LLM Data Leakage", "tactics": ["Exfiltration"], "maturity": "demonstrated", "parent": null},
+    {"id": "AML.T0053", "name": "AI Agent Tool Invocation", "tactics": ["Execution", "Privilege Escalation"], "maturity": "demonstrated", "parent": null},
+    {"id": "AML.T0034", "name": "Cost Harvesting", "tactics": ["Impact"], "maturity": "feasible", "parent": null},
+    {"id": "AML.T0034.002", "name": "Agentic Resource Consumption", "tactics": ["Impact"], "maturity": "feasible", "parent": "AML.T0034"},
+    {"id": "AML.T0024", "name": "Exfiltration via AI Inference API", "tactics": ["Exfiltration"], "maturity": "realized", "parent": null},
+    {"id": "AML.T0110", "name": "AI Agent Tool Poisoning", "tactics": ["Persistence"], "maturity": "realized", "parent": null}
+  ]
+}
